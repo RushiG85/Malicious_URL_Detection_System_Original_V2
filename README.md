@@ -39,7 +39,7 @@ No external AI service is required — everything runs locally on your machine.
 
 ### Prerequisites
 
-- Python **3.11+**
+- Python **3.14.3**
 - Google Chrome (for the extension)
 
 ### 1. Clone the repo
