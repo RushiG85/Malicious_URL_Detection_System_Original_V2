@@ -45,7 +45,7 @@ No external AI service is required — everything runs locally on your machine.
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/RushiG85/Malicious_URL_Detection_System.git
+https://github.com/RushiG85/Malicious_URL_Detection_System_Original_V2.git
 cd Malicious_URL_Detection_System
 ```
 
